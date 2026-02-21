@@ -18,4 +18,5 @@ python src/bfs_shortest_path.py --start 0 --end 4
 ```
 
 ## Notes (BFS vs DFS)
-BFS explores level-by-level, while DFS explores one branch deeply before backtracking. The report includes a short discussion of the differences.
+BFS explores level-by-level (guarantees fewest edges in an unweighted graph), while DFS explores depth-first before backtracking.
+The report includes a short comparison.
